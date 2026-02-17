@@ -41,7 +41,7 @@ typedef cholmod_common_struct cholmod_common;
 // spqr.hpp is not released in libsuitesparse-dev anymore.
 // So we bring this definition from its source code.
 // See: https://github.com/PetterS/SuiteSparse/blob/27e5a8516464a6ac40bd3fa0e5b46e51b11f4765/SPQR/Include/spqr.hpp#L300-L307
-template <typename Entry, typename Int = int64_t> double spqr_maxcolnorm
+template <typename Entry> double spqr_maxcolnorm
 (
     // inputs, not modified
     cholmod_sparse *A,

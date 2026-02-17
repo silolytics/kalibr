@@ -5,7 +5,7 @@
 #include <string>
 
 #include <aslam/Time.hpp>
-#include <cv_bridge/cv_bridge.hpp>
+#include <cv_bridge/cv_bridge.h>
 #include <kalibr2/Image.hpp>
 #include <opencv2/core.hpp>
 #include <rosbag2_cpp/reader.hpp>

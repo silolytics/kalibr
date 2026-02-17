@@ -1,4 +1,4 @@
-cmake_minimum_required(VERSION 3.28.0)
+cmake_minimum_required(VERSION 3.16.0)
 project(bsplines
   VERSION 0.1.0
   DESCRIPTION "BSpline library for non-parametric estimation"

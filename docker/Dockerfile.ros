@@ -1,7 +1,7 @@
-FROM osrf/ros:jazzy-desktop AS base
+FROM osrf/ros:humble-desktop AS base
 
 # Install all dependencies from package list
-RUN --mount=type=bind,source=packages-ubuntu-24.04.txt,target=/tmp/packages.txt \
+RUN --mount=type=bind,source=packages-ubuntu-22.04.txt,target=/tmp/packages.txt \
     apt update && apt install -y $(cat /tmp/packages.txt) \
     && rm -rf /var/lib/apt/lists/*
 

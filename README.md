@@ -20,20 +20,20 @@ docker compose build kalibr_ros
 docker compose run kalibr_ros
 ```
 
-## Build it directly on Ubuntu 24.04 (noble)
+## Build it directly on Ubuntu 22.04 (jammy)
 
 ### Prerequisites
-- **ROS 2 Jazzy Desktop** - Install following the [official ROS 2 installation instructions](https://docs.ros.org/en/jazzy/Installation.html)
+- **ROS 2 Humble Desktop** - Install following the [official ROS 2 installation instructions](https://docs.ros.org/en/humble/Installation.html)
 
 ### Install System Dependencies
 ```bash
 # Install all required packages
-sudo apt update && sudo apt install -y $(cat ./packages-ubuntu-24.04.txt)
+sudo apt update && sudo apt install -y $(cat ./packages-ubuntu-22.04.txt)
 ```
 
 ### Build
 ```bash
-source /opt/ros/jazzy/setup.bash
+source /opt/ros/humble/setup.bash
 colcon build
 source install/setup.bash
 ```
